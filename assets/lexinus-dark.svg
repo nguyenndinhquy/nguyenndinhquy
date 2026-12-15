@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-label="Lexinus · spaced repetition">
+  <style>
+    .s { font-family: 'IBM Plex Sans', 'Segoe UI', system-ui, -apple-system, Roboto, Ubuntu, Arial, sans-serif; }
+    .m { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace; }
+    
+  </style>
+  <rect x=".5" y=".5" width="599" height="299" rx="4" fill="#18181B" stroke="#27272A"/>
+  <text x="28" y="46" class="m" font-size="14" font-weight="500" fill="#60A5FA" letter-spacing="1.6">DATA PRODUCT</text>
+  <text x="28" y="88" class="s" font-size="28" font-weight="600" fill="#FAFAFA" letter-spacing="-.4">Lexinus · spaced repetition</text>
+  <text x="28" y="124" class="s" font-size="17" fill="#A1A1AA">Cards, append-only review events, and scheduling:</text><text x="28" y="149" class="s" font-size="17" fill="#A1A1AA">a learning product built on a clean event model.</text>
+  <text x="28" y="204" class="s" font-size="28" font-weight="600" fill="#FAFAFA">2K+</text><text x="28" y="230" class="s" font-size="15" fill="#71717A">words by topic</text><text x="212" y="204" class="s" font-size="28" font-weight="600" fill="#FAFAFA">A1–C1</text><text x="212" y="230" class="s" font-size="15" fill="#71717A">CEFR levels</text><text x="396" y="204" class="s" font-size="28" font-weight="600" fill="#FAFAFA">SRS</text><text x="396" y="230" class="s" font-size="15" fill="#71717A">review scheduling</text>
+  <path d="M28 252 H572" stroke="#27272A"/>
+  <text x="28" y="280" class="m" font-size="14" fill="#71717A">Role: <tspan fill="#D4D4D8">Data model, full product</tspan></text>
+  <text x="572" y="280" class="s" font-size="15" font-weight="600" fill="#60A5FA" text-anchor="end">Read case study →</text>
+</svg>

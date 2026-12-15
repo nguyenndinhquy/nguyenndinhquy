@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Nguyen Dinh Quy, Data Engineer, open to internship and junior roles">
+  <style>
+    .s { font-family: 'IBM Plex Sans', 'Segoe UI', system-ui, -apple-system, Roboto, Ubuntu, Arial, sans-serif; }
+    .m { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace; }
+    .n { animation: lit 3.2s ease-in-out infinite; }
+    .n1 { animation-delay: .8s; } .n2 { animation-delay: 1.6s; } .n3 { animation-delay: 2.4s; }
+    @keyframes lit { 0%,100% { stroke: #E4E4E7; } 25% { stroke: #2563EB; } }
+
+  </style>
+  <rect x=".5" y=".5" width="1199" height="379" rx="4" fill="#FAFAFA" stroke="#E4E4E7"/>
+  <text x="600" y="72" class="m" font-size="15" font-weight="500" fill="#2563EB" text-anchor="middle" letter-spacing="2.2">DATA ENGINEER · OPEN TO INTERNSHIP &amp; JUNIOR ROLES</text>
+  <text x="600" y="134" class="s" font-size="52" font-weight="600" fill="#09090B" text-anchor="middle" letter-spacing="-1">Nguyen Dinh Quy</text>
+  <text x="600" y="182" class="s" font-size="21" fill="#3F3F46" text-anchor="middle">I build data pipelines that take raw device signals, clean them, and land</text>
+  <text x="600" y="212" class="s" font-size="21" fill="#3F3F46" text-anchor="middle">them in PostgreSQL/PostGIS where people can query, monitor, and decide.</text>
+  <text x="600" y="252" class="s" font-size="17" fill="#475569" text-anchor="middle">Information Systems at HUTECH · Graduating January 2027 · Ho Chi Minh City</text>
+  <g>
+    <rect x="204" y="290" width="150" height="44" rx="4" fill="#FFFFFF" stroke="#E4E4E7" class="n n0"/>
+    <text x="279.0" y="317" class="m" font-size="13" fill="#3F3F46" text-anchor="middle" letter-spacing="1">DEVICES</text>
+    <path d="M354 312 H418" stroke="#E4E4E7" stroke-width="2"/>
+    <circle r="3.5" fill="#2563EB"><animateMotion dur="1.6s" begin="-0.0s" repeatCount="indefinite" path="M354 312 H418"/></circle>
+    <rect x="418" y="290" width="150" height="44" rx="4" fill="#FFFFFF" stroke="#E4E4E7" class="n n1"/>
+    <text x="493.0" y="317" class="m" font-size="13" fill="#3F3F46" text-anchor="middle" letter-spacing="1">ETL</text>
+    <path d="M568 312 H632" stroke="#E4E4E7" stroke-width="2"/>
+    <circle r="3.5" fill="#2563EB"><animateMotion dur="1.6s" begin="-0.4s" repeatCount="indefinite" path="M568 312 H632"/></circle>
+    <rect x="632" y="290" width="150" height="44" rx="4" fill="#FFFFFF" stroke="#E4E4E7" class="n n2"/>
+    <text x="707.0" y="317" class="m" font-size="13" fill="#3F3F46" text-anchor="middle" letter-spacing="1">POSTGIS</text>
+    <path d="M782 312 H846" stroke="#E4E4E7" stroke-width="2"/>
+    <circle r="3.5" fill="#2563EB"><animateMotion dur="1.6s" begin="-0.8s" repeatCount="indefinite" path="M782 312 H846"/></circle>
+    <rect x="846" y="290" width="150" height="44" rx="4" fill="#FFFFFF" stroke="#E4E4E7" class="n n3"/>
+    <text x="921.0" y="317" class="m" font-size="13" fill="#3F3F46" text-anchor="middle" letter-spacing="1">DASHBOARD</text>
+  </g>
+</svg>

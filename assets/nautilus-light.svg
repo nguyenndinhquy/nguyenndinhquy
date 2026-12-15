@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-label="Nautilus · vessel monitoring">
+  <style>
+    .s { font-family: 'IBM Plex Sans', 'Segoe UI', system-ui, -apple-system, Roboto, Ubuntu, Arial, sans-serif; }
+    .m { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace; }
+    
+  </style>
+  <rect x=".5" y=".5" width="599" height="299" rx="4" fill="#FFFFFF" stroke="#E4E4E7"/>
+  <text x="28" y="46" class="m" font-size="14" font-weight="500" fill="#2563EB" letter-spacing="1.6">PIPELINE · POSTGIS</text>
+  <text x="28" y="88" class="s" font-size="28" font-weight="600" fill="#09090B" letter-spacing="-.4">Nautilus · vessel monitoring</text>
+  <text x="28" y="124" class="s" font-size="17" fill="#475569">VMS signals (UDP/NMEA) through ETL into PostGIS,</text><text x="28" y="149" class="s" font-size="17" fill="#475569">then served to a dashboard and a mobile app.</text>
+  <text x="28" y="204" class="s" font-size="28" font-weight="600" fill="#09090B">~50</text><text x="28" y="230" class="s" font-size="15" fill="#71717A">vessels tracked</text><text x="212" y="204" class="s" font-size="28" font-weight="600" fill="#09090B">4.8K</text><text x="212" y="230" class="s" font-size="15" fill="#71717A">positions / day</text><text x="396" y="204" class="s" font-size="28" font-weight="600" fill="#09090B">15+</text><text x="396" y="230" class="s" font-size="15" fill="#71717A">tables · 8 domains</text>
+  <path d="M28 252 H572" stroke="#E4E4E7"/>
+  <text x="28" y="280" class="m" font-size="14" fill="#71717A">Role: <tspan fill="#3F3F46">Data design, ETL, backend</tspan></text>
+  <text x="572" y="280" class="s" font-size="15" font-weight="600" fill="#2563EB" text-anchor="end">Read case study →</text>
+</svg>
