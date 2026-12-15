@@ -95,12 +95,63 @@ def project(t, eyebrow, title, desc, stats, role):
 """
 
 
+def featured(t, eyebrow, title, desc, stats, role, nodes, cta):
+    """A full-width project card: text and stats on the left, an animated pipeline on the right."""
+    w, h = 1200, 300
+    d = "".join(f'<text x="28" y="{124 + i*25}" class="s" font-size="17" fill="{t["muted"]}">{line}</text>'
+                for i, line in enumerate(desc))
+    st = []
+    for i, (num, label) in enumerate(stats):
+        x = 28 + i * 184
+        st.append(f'<text x="{x}" y="204" class="s" font-size="28" font-weight="600" fill="{t["text"]}">{num}</text>')
+        st.append(f'<text x="{x}" y="230" class="s" font-size="15" fill="{t["faint"]}">{label}</text>')
+    nw, gap, ny = 120, 20, 150
+    x0 = w - 28 - (len(nodes) * nw + (len(nodes) - 1) * gap)
+    parts = []
+    for i, name in enumerate(nodes):
+        x = x0 + i * (nw + gap)
+        parts.append(f'<rect x="{x}" y="{ny}" width="{nw}" height="44" rx="4" fill="{t["bg"]}" '
+                     f'stroke="{t["border"]}" class="n n{i}"/>')
+        parts.append(f'<text x="{x + nw/2}" y="{ny + 27}" class="m" font-size="13" fill="{t["body"]}" '
+                     f'text-anchor="middle" letter-spacing="1">{name}</text>')
+        if i < len(nodes) - 1:
+            a, b = x + nw, x + nw + gap
+            parts.append(f'<path d="M{a} {ny+22} H{b}" stroke="{t["border"]}" stroke-width="2"/>')
+            parts.append(f'<circle r="3" fill="{t["accent"]}"><animateMotion dur="1s" '
+                         f'begin="-{i*0.25:.2f}s" repeatCount="indefinite" path="M{a} {ny+22} H{b}"/></circle>')
+    pipe = "".join(parts)
+    css = f""".n {{ animation: lit 3.2s ease-in-out infinite; }}
+    .n1 {{ animation-delay: .8s; }} .n2 {{ animation-delay: 1.6s; }} .n3 {{ animation-delay: 2.4s; }}
+    @keyframes lit {{ 0%,100% {{ stroke: {t["border"]}; }} 25% {{ stroke: {t["accent"]}; }} }}
+"""
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{title}">
+  {style(css)}
+  <rect x=".5" y=".5" width="{w-1}" height="{h-1}" rx="4" fill="{t["surface"]}" stroke="{t["border"]}"/>
+  <text x="28" y="46" class="m" font-size="14" font-weight="500" fill="{t["accent"]}" letter-spacing="1.6">{eyebrow}</text>
+  <text x="28" y="88" class="s" font-size="28" font-weight="600" fill="{t["text"]}" letter-spacing="-.4">{title}</text>
+  {d}
+  {"".join(st)}
+  <text x="{x0}" y="{ny - 18}" class="m" font-size="12" fill="{t["faint"]}" letter-spacing="1">TCP STREAM · ETL · COLUMNAR STORE · LIVE MAP</text>
+  {pipe}
+  <path d="M28 252 H{w-28}" stroke="{t["border"]}"/>
+  <text x="28" y="280" class="m" font-size="14" fill="{t["faint"]}">Role: <tspan fill="{t["body"]}">{role}</tspan></text>
+  <text x="{w-28}" y="280" class="s" font-size="15" font-weight="600" fill="{t["accent"]}" text-anchor="end">{cta}</text>
+</svg>
+"""
+
+
 def main():
     out = Path(__file__).resolve().parent.parent / "assets"
     out.mkdir(exist_ok=True)
     for name, t in THEMES.items():
         files = {
             "header": header(t),
+            "ocean-guard": featured(t, "NEWEST · STREAMING ETL", "Ocean Guard · IUU fishing detection",
+                                    ["Live AIS from a Rust simulator, validated and geofenced",
+                                     "with H3 in Polars, then checked for IUU in DuckDB."],
+                                    [("500", "vessels simulated"), ("8/8", "scenarios pass"), ("H3 r9", "~0.5 km geofence")],
+                                    "Solo project: ETL, detection, dashboard",
+                                    ["RUST SIM", "POLARS", "DUCKDB", "STREAMLIT"], "View on GitHub →"),
             "nautilus": project(t, "PIPELINE · POSTGIS", "Nautilus · vessel monitoring",
                                 ["VMS signals (UDP/NMEA) through ETL into PostGIS,",
                                  "then served to a dashboard and a mobile app."],

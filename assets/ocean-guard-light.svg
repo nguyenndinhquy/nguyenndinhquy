@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Ocean Guard · IUU fishing detection">
+  <style>
+    .s { font-family: 'IBM Plex Sans', 'Segoe UI', system-ui, -apple-system, Roboto, Ubuntu, Arial, sans-serif; }
+    .m { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace; }
+    .n { animation: lit 3.2s ease-in-out infinite; }
+    .n1 { animation-delay: .8s; } .n2 { animation-delay: 1.6s; } .n3 { animation-delay: 2.4s; }
+    @keyframes lit { 0%,100% { stroke: #E4E4E7; } 25% { stroke: #2563EB; } }
+
+  </style>
+  <rect x=".5" y=".5" width="1199" height="299" rx="4" fill="#FFFFFF" stroke="#E4E4E7"/>
+  <text x="28" y="46" class="m" font-size="14" font-weight="500" fill="#2563EB" letter-spacing="1.6">NEWEST · STREAMING ETL</text>
+  <text x="28" y="88" class="s" font-size="28" font-weight="600" fill="#09090B" letter-spacing="-.4">Ocean Guard · IUU fishing detection</text>
+  <text x="28" y="124" class="s" font-size="17" fill="#475569">Live AIS from a Rust simulator, validated and geofenced</text><text x="28" y="149" class="s" font-size="17" fill="#475569">with H3 in Polars, then checked for IUU in DuckDB.</text>
+  <text x="28" y="204" class="s" font-size="28" font-weight="600" fill="#09090B">500</text><text x="28" y="230" class="s" font-size="15" fill="#71717A">vessels simulated</text><text x="212" y="204" class="s" font-size="28" font-weight="600" fill="#09090B">8/8</text><text x="212" y="230" class="s" font-size="15" fill="#71717A">scenarios pass</text><text x="396" y="204" class="s" font-size="28" font-weight="600" fill="#09090B">H3 r9</text><text x="396" y="230" class="s" font-size="15" fill="#71717A">~0.5 km geofence</text>
+  <text x="632" y="132" class="m" font-size="12" fill="#71717A" letter-spacing="1">TCP STREAM · ETL · COLUMNAR STORE · LIVE MAP</text>
+  <rect x="632" y="150" width="120" height="44" rx="4" fill="#FAFAFA" stroke="#E4E4E7" class="n n0"/><text x="692.0" y="177" class="m" font-size="13" fill="#3F3F46" text-anchor="middle" letter-spacing="1">RUST SIM</text><path d="M752 172 H772" stroke="#E4E4E7" stroke-width="2"/><circle r="3" fill="#2563EB"><animateMotion dur="1s" begin="-0.00s" repeatCount="indefinite" path="M752 172 H772"/></circle><rect x="772" y="150" width="120" height="44" rx="4" fill="#FAFAFA" stroke="#E4E4E7" class="n n1"/><text x="832.0" y="177" class="m" font-size="13" fill="#3F3F46" text-anchor="middle" letter-spacing="1">POLARS</text><path d="M892 172 H912" stroke="#E4E4E7" stroke-width="2"/><circle r="3" fill="#2563EB"><animateMotion dur="1s" begin="-0.25s" repeatCount="indefinite" path="M892 172 H912"/></circle><rect x="912" y="150" width="120" height="44" rx="4" fill="#FAFAFA" stroke="#E4E4E7" class="n n2"/><text x="972.0" y="177" class="m" font-size="13" fill="#3F3F46" text-anchor="middle" letter-spacing="1">DUCKDB</text><path d="M1032 172 H1052" stroke="#E4E4E7" stroke-width="2"/><circle r="3" fill="#2563EB"><animateMotion dur="1s" begin="-0.50s" repeatCount="indefinite" path="M1032 172 H1052"/></circle><rect x="1052" y="150" width="120" height="44" rx="4" fill="#FAFAFA" stroke="#E4E4E7" class="n n3"/><text x="1112.0" y="177" class="m" font-size="13" fill="#3F3F46" text-anchor="middle" letter-spacing="1">STREAMLIT</text>
+  <path d="M28 252 H1172" stroke="#E4E4E7"/>
+  <text x="28" y="280" class="m" font-size="14" fill="#71717A">Role: <tspan fill="#3F3F46">Solo project: ETL, detection, dashboard</tspan></text>
+  <text x="1172" y="280" class="s" font-size="15" font-weight="600" fill="#2563EB" text-anchor="end">View on GitHub →</text>
+</svg>
