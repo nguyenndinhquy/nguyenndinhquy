@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <code>SQL</code> <code>Python</code> <code>PostgreSQL / PostGIS</code> <code>SQL Server</code> <code>ETL</code> <code>Docker</code> <code>Power BI</code>
+  <code>SQL(SQL Server, PostgreSQL,...)</code> <code>nonSQL(SQLite, DuckDB) </code> <code>Python</code> <code>Java</code>  <code>ETL/ELT System</code> <code>Power BI</code> <code>C# (.Net)</code>
 </p>
 
 ## Projects
